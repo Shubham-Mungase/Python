@@ -1,0 +1,9 @@
+a=[10,20,30,40,50,60,70,80,100]
+print("Value =",a[2])
+print("Value =",a[-2])
+print("Value =",a[2:4])
+print("Value =",a[2:])
+print("Value =",a[:4])
+print("Value =",a[-3:])
+print("Value =",a[-5:-3])
+print("Value =",a[-3:-5])
